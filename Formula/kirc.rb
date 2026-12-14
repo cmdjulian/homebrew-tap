@@ -1,30 +1,30 @@
-# Generated with JReleaser 1.18.0 at 2026-12-14T13:24:14.278612313Z
+# Generated with JReleaser 1.18.0 at 2026-12-14T14:22:18.540815698Z
 
 class Kirc < Formula
   desc "Fast, agent-ready container image CLI and OCI / Docker registry client for Kotlin & Java 25+"
   homepage "https://github.com/cmdjulian/kirc"
-  version "2.1.4"
+  version "2.1.5"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/cmdjulian/kirc/releases/download/v2.1.4/kirc-linux-arm64", :using => :nounzip
-    sha256 "0c0a1d74c028eea0691923e90dec4366d36b2cfc61fd697dea7838e2eecfd771"
+    url "https://github.com/cmdjulian/kirc/releases/download/v2.1.5/kirc-linux-arm64", :using => :nounzip
+    sha256 "750aa0d22077f0dd18709dff9c21484b6d25861686b5830aa65ffd98d9151480"
 
     def install
       bin.install "kirc-linux-arm64" => "kirc"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/cmdjulian/kirc/releases/download/v2.1.4/kirc-linux-amd64", :using => :nounzip
-    sha256 "0e9851c84418b0c012999f2efc18578a4b1f404fd3e05523253b3da9b93290bc"
+    url "https://github.com/cmdjulian/kirc/releases/download/v2.1.5/kirc-linux-amd64", :using => :nounzip
+    sha256 "27e5613d2175942ab5b875115e5ad9e9feab828019cd5d4e9513bf25d8c610c6"
 
     def install
       bin.install "kirc-linux-amd64" => "kirc"
     end
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/cmdjulian/kirc/releases/download/v2.1.4/kirc-darwin-arm64", :using => :nounzip
-    sha256 "4c18cc8af61ed314e59997591fefd21317798942af8ca0ab65e8dba5860e18c1"
+    url "https://github.com/cmdjulian/kirc/releases/download/v2.1.5/kirc-darwin-arm64", :using => :nounzip
+    sha256 "a33abbf007f5fb15c849a5f44f172265883a60ea0ce28ba35a30f48480068702"
 
     def install
       bin.install "kirc-darwin-arm64" => "kirc"
@@ -35,6 +35,6 @@ class Kirc < Formula
   # kirc has a `version` subcommand, no --version flag (JReleaser 1.18.0's flat-binary template, otherwise unchanged)
   test do
     output = shell_output("#{bin}/kirc version")
-    assert_match "2.1.4", output
+    assert_match "2.1.5", output
   end
 end
